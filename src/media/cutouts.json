@@ -1,0 +1,66 @@
+{
+  "toyota-land-cruiser-lc300": {
+    "width": 1400,
+    "height": 698
+  },
+  "toyota-land-cruiser-lc200-v8": {
+    "width": 1400,
+    "height": 743
+  },
+  "toyota-prado": {
+    "width": 1400,
+    "height": 765
+  },
+  "toyota-fortuner": {
+    "width": 1400,
+    "height": 846
+  },
+  "toyota-revo": {
+    "width": 1400,
+    "height": 860
+  },
+  "mercedes-benz": {
+    "width": 1400,
+    "height": 692
+  },
+  "audi-a3": {
+    "width": 1400,
+    "height": 761
+  },
+  "audi-a4": {
+    "width": 1400,
+    "height": 675
+  },
+  "audi-a5": {
+    "width": 1400,
+    "height": 897
+  },
+  "audi-a6": {
+    "width": 1400,
+    "height": 718
+  },
+  "bmw": {
+    "width": 1400,
+    "height": 647
+  },
+  "bmw-i7": {
+    "width": 1400,
+    "height": 670
+  },
+  "honda-civic-rs-turbo": {
+    "width": 1400,
+    "height": 604
+  },
+  "toyota-corolla": {
+    "width": 1400,
+    "height": 733
+  },
+  "suzuki-alto": {
+    "width": 1400,
+    "height": 657
+  },
+  "jac-hunter": {
+    "width": 1400,
+    "height": 845
+  }
+}
