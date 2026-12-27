@@ -1,0 +1,66 @@
+{
+  "settings": {
+    "whatsapp_number": null,
+    "phone": null,
+    "email": null,
+    "address": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "tiktok_url": null
+  },
+  "categories": [
+    {
+      "slug": "luxury",
+      "name": "Luxury"
+    },
+    {
+      "slug": "suv",
+      "name": "SUVs"
+    },
+    {
+      "slug": "sedan",
+      "name": "Sedans"
+    },
+    {
+      "slug": "economy",
+      "name": "Economy"
+    },
+    {
+      "slug": "pickup",
+      "name": "Pickup Trucks"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "how-to-book",
+      "question": "How do I book a car?",
+      "answer": "Choose a vehicle, pick your dates and locations, and send the booking form. You'll get a reference number straight away, and we reply to confirm the details."
+    },
+    {
+      "id": "when-reserved",
+      "question": "Is my car reserved as soon as I send the form?",
+      "answer": "Not yet. The form sends us a request. Your booking is set once we've confirmed the vehicle, the dates and the final amount with you."
+    },
+    {
+      "id": "estimate",
+      "question": "How is the estimated amount worked out?",
+      "answer": "It's the vehicle's daily rate multiplied by the number of days between pickup and return. Collecting and returning on the same day counts as one day. All rates are in Pakistani rupees."
+    },
+    {
+      "id": "drop-off",
+      "question": "Can I return the car somewhere else?",
+      "answer": "You can enter a different drop-off location when you book. We'll let you know when we reply whether we can arrange it."
+    },
+    {
+      "id": "exact-car",
+      "question": "Will I get the exact car in the photo?",
+      "answer": "Photos show the model. Colour, trim and year can differ, so tell us in your message if any of these matter to you."
+    },
+    {
+      "id": "requirements",
+      "question": "What documents, deposit or driver options apply?",
+      "answer": "Mention your needs in the booking message. We'll go through the current requirements with you before anything is confirmed."
+    }
+  ],
+  "testimonials": []
+}
